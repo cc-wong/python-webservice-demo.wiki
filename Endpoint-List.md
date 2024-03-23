@@ -10,3 +10,4 @@ Root URL: <http://localhost:5000>
 | `/getSumoHonbashoSchedule` | GET         | Determines the Grand Sumo Tournament schedule for a given year.    |
 
 For details, please refer to the Swagger UI API documentation: <http://localhost:5000/api/doc>
+Also available at: <https://python-webservice-demo.onrender.com/api/doc> (currently v1.2.0)
