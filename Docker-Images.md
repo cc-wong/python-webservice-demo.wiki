@@ -1,1 +1,3 @@
-Public view at Docker Hub: <https://hub.docker.com/r/ccwong4869/python-webservice-demo>
+At Docker Hub: <https://hub.docker.com/r/ccwong4869/python-webservice-demo>
+
+See the Overview section for the list of Docker images (tags).
