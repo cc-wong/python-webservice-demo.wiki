@@ -1,1 +1,0 @@
-By Cecilia Wong.
