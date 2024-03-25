@@ -1,1 +1,1 @@
-<https://hub.docker.com/r/ccwong4869/python-webservice-demo>
+Public view at Docker Hub: <https://hub.docker.com/r/ccwong4869/python-webservice-demo>
