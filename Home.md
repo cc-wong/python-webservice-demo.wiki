@@ -19,4 +19,4 @@ On [Render](https://render.com/) | <https://python-webservice-demo.onrender.com>
 The full API documentation is hosted at [this repository's Pages](https://cc-wong.github.io/python-webservice-demo).
 * API calls by the "Try it out" feature are made to the Render instance.
 
-URL to local copy of documentation: <http://localhost:5000/api/doc>
+Local copy of API documentation for testing your local webservice instance: <http://localhost:5000/api/doc>
