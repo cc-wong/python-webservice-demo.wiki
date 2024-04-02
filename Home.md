@@ -3,7 +3,8 @@
 Environment | Base URL | Remark(s)
 ---: | :--- | :---
 Local development/testing | <http://localhost:5000/> |
-On [Render](https://render.com/) | <https://python-webservice-demo.onrender.com> | Runs the version at `master` branch.
+On [Render](https://render.com/) | <https://python-webservice-demo.onrender.com> | - Runs the version at `master` branch.<br>- Spins down after some time of inactivity.<br>If an API call is made when it has spun down, it will take 30-50 seconds to start up again, and the app will therefore take a significant amount of time to load data.
+On Azure | <https://python-ws-demo.azurewebsites.net/> | - Runs the version at `master` branch.<br>- Using free tier.
 
 # Endpoints
 The full API documentation is hosted at [this repository's Pages](https://cc-wong.github.io/python-webservice-demo).
