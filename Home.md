@@ -3,8 +3,8 @@
 Environment | Base URL | Remark(s)
 ---: | :--- | :---
 Local development/testing | <http://localhost:5000/> |
-On [Render](https://render.com/) | <https://python-webservice-demo.onrender.com> | - Runs the version at `master` branch.<br>- Sleeps after some time of inactivity.<br>Startup (cold start) is triggered when an endpoint is called in this case, which may take around 30-50 seconds.
-On Azure | <https://python-ws-demo.azurewebsites.net/> | - Runs the version at `master` branch.<br>- Using free tier. CPU time limited to 60 minutes/day, and service will become unavailable for the day when the quota is used up.<br>[Unloads after some time of inactivity](https://learn.microsoft.com/en-us/troubleshoot/azure/app-service/web-apps-performance-faqs#how-do-i-decrease-the-response-time-for-the-first-request-after-idle-time), apparently 20 minutes; may take more than one minute to bring it back up after that.
+On [Render](https://render.com/) | <https://python-webservice-demo.onrender.com> | - Runs the version at `master` branch.<br>- Using the free tier.<br>- Sleeps after the webservice has been idle for 15 minutes.<br>Startup (cold start) is triggered when an endpoint is called in this case, which may take around 30-50 seconds.
+On Azure | <https://python-ws-demo.azurewebsites.net/> | - Runs the version at `master` branch.<br>- Using the free tier. CPU time limited to 60 minutes/day, and service will become unavailable for the day when the quota is used up.<br>[Unloads after some time of inactivity](https://learn.microsoft.com/en-us/troubleshoot/azure/app-service/web-apps-performance-faqs#how-do-i-decrease-the-response-time-for-the-first-request-after-idle-time), apparently 20 minutes; may take more than one minute to bring it back up after that.
 
 > [!TIP]
 > You may ping the webservice with the `/healthcheck` endpoint once to "wake up" an instance that has gone to sleep as mentioned above.\
