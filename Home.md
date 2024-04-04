@@ -34,9 +34,9 @@ Local copy of API documentation for testing your local webservice instance: <htt
 | `/healthcheck`             | GET/HEAD.   | May be used to implement healthcheck mechanism.                    |
 
 # Environment variable(s)
-| Name | Description |
-| :--- | :--- |
-| LOG_LEVEL | Configures the application log level. (Default: INFO)<br>Ref: <https://docs.python.org/3/howto/logging.html> |
+| Name | Description | Default<br>(if not set) |
+| :--- | :--- | :--- |
+| LOG_LEVEL | Configures the application log level.<br>Set to DEBUG in `flaskapp/.env` for the local instance.<br><br>Ref: <https://docs.python.org/3/howto/logging.html> | INFO |
 
 # Docker images
 At Docker Hub: <https://hub.docker.com/r/ccwong4869/python-webservice-demo>
