@@ -1,12 +1,22 @@
-# Related to the webservice
+# The webservice
 | File/Directory | Description |
 | :--- | :--- |
 | App.py | Main Python module for the webservice. |
 | honbasho_calendar.py | Module for operations related to the Grand Sumo Tournament schedule.<br/>Used by endpoint `/getSumoHonbashoSchedule`. |
-| flaskapp/__init__.py | Python file related to Flask app initialization. |
-| data | Data file(s) used by the webservice. |
-| test_*.py | Test cases for Python modules.<br/>The name after `test_` denotes the corresponding Python module. |
-| api/doc/swagger.yaml | Swagger UI YAML file for the local development environment copy of the API documentation. |
+| flaskapp/\_\_init\_\_.py | Python file related to Flask app initialization. |
+| data/ | Directory for the data file(s) used by the webservice. |
+
+## Configurations
+| File/Directory | Description |
+| :--- | :--- |
+| config.ini | App configurations shared among all environments. |
+| flaskapp/.env | Environment variable configuration for the local instance. |
+
+## Tests and documentation
+| File/Directory | Description |
+| :--- | :--- |
+| \_\_tests\_\_/ | Directory for the test cases for Python modules. |
+| api/doc/swagger.yaml | Swagger UI YAML file for the API documentation accessible from `<base URL>/api/doc`. |
 
 # Related to Docker deployment
 | File/Directory | Description |
@@ -19,6 +29,6 @@
 # Others
 | File/Directory | Description |
 | :--- | :--- |
-| .github/workflows/main.yml | GitHub workflow configuration file. |
-| docs/ | Files related to the API documentation hosted at this repository's GitHub pages.<br/>The `swagger.yaml` here should be updated to align with the one at `api/doc/` on each release when the changes are pushed to the `master` branch. |
 | README.md | The contents of this repository's README section. |
+| .github/workflows/main.yml | GitHub workflow configuration file. |
+| docs/ | Files related to the API documentation hosted at this repository's GitHub pages.<br/>The `swagger.yaml` here will be updated to align with the one at `api/doc/`. |
