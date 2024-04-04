@@ -3,8 +3,10 @@
 Environment | Base URL | Remark(s)
 ---: | :--- | :---
 Local development/testing | <http://localhost:5000/> |
-On [Render](https://render.com/) | <https://python-webservice-demo.onrender.com> | - Runs the version at `master` branch.<br>- Spins down after some time of inactivity.<br>If an API call is made when it has spun down, it will take 30-50 seconds to start up again, and the app will therefore take a significant amount of time to load data.
+On [Render](https://render.com/) | <https://python-webservice-demo.onrender.com> | - Runs the version at `master` branch.<br>- Spins down after some time of inactivity.<br>Startup (cold start) is triggered when an endpoint is called in this case, which may take around 30-50 seconds.[^1]
 On Azure | <https://python-ws-demo.azurewebsites.net/> | - Runs the version at `master` branch.<br>- Using free tier. CPU time limited to 60 minutes/day, and service will become unavailable for the day when the quota is used up.<br>[Unloads after some time of inactivity](https://learn.microsoft.com/en-us/troubleshoot/azure/app-service/web-apps-performance-faqs#how-do-i-decrease-the-response-time-for-the-first-request-after-idle-time), apparently 20 minutes; may take more than one minute to bring it back up after that.
+
+[^1]: My reference.
 
 # Endpoints
 The full API documentation is hosted at [this repository's Pages](https://cc-wong.github.io/python-webservice-demo).
