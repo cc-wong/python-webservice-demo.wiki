@@ -13,4 +13,5 @@ Upon a push request to `master`, builds a Docker image and update the `master` t
 # Docker Hub webhook
 **Name:** python-webservice-demo: deploy master image
 
-When an image is pushed to Docker Hub with the `master` tag, a deployment to Render is triggered using the web service's Deploy Hook.
+When an image is pushed to Docker Hub with the `master` tag, a deployment to Render is triggered using the web service's Deploy Hook.\
+Therefore, this webhook is triggered as a result of the aforementioned GitHub workflow.
