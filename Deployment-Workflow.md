@@ -1,4 +1,5 @@
-<img width="770" alt="Workflow: Update Docker image and deploy to Render" src="https://github.com/cc-wong/python-webservice-demo/assets/52849782/dcf52bac-5cd5-4011-9fd4-8752200a08f2">
+<img width="740" alt="Workflow: Update Docker image and deploy to Render" src="https://github.com/cc-wong/python-webservice-demo/assets/52849782/287938ca-126e-4380-8fb6-b87a17ae2acb">
+
 
 # GitHub workflow
 **Name:** Docker CI/CD\
