@@ -3,12 +3,12 @@
 Environment | Base URL | Remark(s)
 ---: | :--- | :---
 Local development/testing | <http://localhost:5000/> |
-On [Render](https://render.com/) | <https://python-webservice-demo.onrender.com> | - Runs the version at `master` branch.<br>- Using the free tier.<br>- Sleeps after the webservice has been idle for 15 minutes.<br>Startup (cold start) is triggered when an endpoint is called in this case, which may take around 30-50 seconds.
+On [Render](https://render.com/) | <https://python-webservice-demo.onrender.com> | - Runs the version at `master` branch.<br>- Using the free tier.<br>- Sleeps after the webservice has been idle for 15 minutes. Startup (cold start) is triggered when an endpoint is called in this case, which may take around 30-50 seconds.<br>This problem is now mitigated by keep-alive mechanism using [UptimeRobot](https://uptimerobot.com/) with the `/healthcheck` endpoint.
 On Azure | <https://python-ws-demo.azurewebsites.net/> | - Runs the version at `master` branch.<br>- Using the free tier. CPU time limited to 60 minutes/day, and service will become unavailable for the day when the quota is used up.<br>[Unloads after some time of inactivity](https://learn.microsoft.com/en-us/troubleshoot/azure/app-service/web-apps-performance-faqs#how-do-i-decrease-the-response-time-for-the-first-request-after-idle-time), apparently 20 minutes; may take more than one minute to bring it back up after that.
 
 > [!TIP]
-> You may ping the webservice with the `/healthcheck` endpoint once to "wake up" an instance that has gone to sleep as mentioned above.\
-> eg. With Curl:
+> To healthcheck the webservice, ping the webservice with the `/healthcheck` endpoint.\
+> eg. Using Curl:
 > ```
 > curl --head '<Base URL of environment>/healthcheck'
 > ```
@@ -16,6 +16,7 @@ On Azure | <https://python-ws-demo.azurewebsites.net/> | - Runs the version at `
 > ```
 > <Base URL of environment>/api/doc
 > ```
+> These may also be used for "waking up" an instance that has gone to sleep as mentioned above.
 
 # Endpoints
 The full API documentation is hosted at [this repository's Pages](https://cc-wong.github.io/python-webservice-demo).
