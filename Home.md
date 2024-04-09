@@ -42,7 +42,7 @@ Local copy of API documentation for testing your local webservice instance: <htt
 ## Custom configuration for local testing
 Create a new `.env*` configuration file and set it with the `-e` option when starting the webservice.
 
-For example, for a configuration file in the `flaskapp` folder and named `.env.local`, the command would be:
+For example, for a configuration file `.env.local` in the `flaskapp` folder, the command would be:
 ```
 python3 -m flask -A App.py -e flaskapp/.env.local run
 ```
