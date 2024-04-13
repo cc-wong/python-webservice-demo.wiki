@@ -38,3 +38,8 @@ Local copy of API documentation for testing your local webservice instance: <htt
 At Docker Hub: <https://hub.docker.com/r/ccwong4869/python-webservice-demo>
 
 See the Overview section for the list of Docker images (tags).
+
+# Enhancement(s) planned for next release
+1. New option to simulate webservice call delay in `/getSumoHonbashoSchedule`, controlled by environment variable `SIM_DELAY_HONBASHO_SCHEDULE`.
+   - To be used in the local development environment only.
+   - Designed to support other endpoints in the future.
