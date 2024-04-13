@@ -1,3 +1,10 @@
+# Environment-independent configurations
+File: `config.ini`
+| Section | Key | Description |
+| --- | --- | :--- |
+| Logging | log_level | The default log level if none is configured in the environment variables (see below). |
+| Logging | format | The log message format. |
+
 # Environment variable(s)
 | Name | Description | Default<br>(if not set) |
 | :--- | :--- | :--- |
