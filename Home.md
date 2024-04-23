@@ -43,3 +43,9 @@ See the Overview section for the list of Docker images (tags).
 1. New option to simulate webservice call delay in `/getSumoHonbashoSchedule`, controlled by environment variable `SIM_DELAY_HONBASHO_SCHEDULE`.
    - To be used in the local development environment only.
    - Designed to support other endpoints in the future.
+2. Change body payload type of status code 400 responses from string (HTML) to JSON.\
+   Affected endpoints:
+   - `/calculateDate`
+   - `/getWorkers`
+   - `/timestwo`
+   - `/getSumoHonbashoSchedule`
