@@ -35,7 +35,9 @@ Local copy of API documentation for testing your local webservice instance: <htt
 | `/healthcheck`             | GET/HEAD.   | May be used to implement healthcheck mechanism.                    |
 
 # Docker images
-At Docker Hub: <https://hub.docker.com/r/ccwong4869/python-webservice-demo>
+At Docker Hub: <https://hub.docker.com/r/ccwong4869/python-webservice-demo>\
+GitHub workflow for automated deployment: 
+[![Docker CI/CD](https://github.com/cc-wong/python-webservice-demo/actions/workflows/main.yml/badge.svg)](https://github.com/cc-wong/python-webservice-demo/actions/workflows/main.yml)
 
 See the Overview section for the list of Docker images (tags).
 
