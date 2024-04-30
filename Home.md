@@ -27,7 +27,7 @@ Local copy of API documentation for testing your local webservice instance: <htt
 | Endpoint                   | HTTP Method | Description                                                        |
 | -------------------------- | ----------- | ------------------------------------------------------------------ |
 | `/`                        | GET         | Prints "Hello World!".                                             |
-| `/<name>`                  | GET         | Prints a personalized greeting with the name provided by `<name>`. |
+| `/greeting/{name}`         | GET         | Prints a personalized greeting with the name provided by `{name}`. |
 | `/timestwo`                | POST        | Multiplies a number by 2.                                          |
 | `/getWorkers`              | POST        | Retrieves a list of workers configured in a backend JSON file.     |
 | `/calculateDate`           | POST        | Calculates a specified number of weeks before/after a given date.  |
