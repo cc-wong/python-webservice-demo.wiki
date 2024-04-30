@@ -32,7 +32,7 @@ Local copy of API documentation for testing your local webservice instance: <htt
 | `/getWorkers`              | POST        | Retrieves a list of workers configured in a backend JSON file.     |
 | `/calculateDate`           | POST        | Calculates a specified number of weeks before/after a given date.  |
 | `/getSumoHonbashoSchedule` | GET         | Determines the Grand Sumo Tournament schedule for a given year.    |
-| `/healthcheck`             | GET/HEAD.   | May be used to implement healthcheck mechanism.                    |
+| `/healthcheck`             | GET/HEAD    | May be used to implement healthcheck mechanism.                    |
 
 # Docker images
 At Docker Hub: <https://hub.docker.com/r/ccwong4869/python-webservice-demo>\
@@ -42,12 +42,4 @@ GitHub workflow for automated deployment:
 See the Overview section for the list of Docker images (tags).
 
 # Enhancement(s) planned for next release
-1. New option to simulate webservice call delay in `/getSumoHonbashoSchedule`, controlled by environment variable `SIM_DELAY_HONBASHO_SCHEDULE`.
-   - To be used in the local development environment only.
-   - Designed to support other endpoints in the future.
-2. Change body payload type of status code 400 responses from string (HTML) to JSON.\
-   Affected endpoints:
-   - `/calculateDate`
-   - `/getWorkers`
-   - `/timestwo`
-   - `/getSumoHonbashoSchedule`
+(TBC)
