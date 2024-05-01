@@ -1,18 +1,28 @@
-<img width="740" alt="Workflow: Update Docker image and deploy to Render" src="https://github.com/cc-wong/python-webservice-demo/assets/52849782/287938ca-126e-4380-8fb6-b87a17ae2acb">
-
+> [!NOTE]
+> Deployment to Render was previously done at Docker Hub, using its webhook to deploy the `master` tag image.\
+> However, the webhook is triggered whenever _any_ image is pushed to Docker Hub, not just the one with the `master` tag,
+> thus triggering unwanted deployments even when no changes are made to the `master` branch.
 
 # GitHub workflow
-**Name:** Docker CI/CD\
-**Configuration file:** main.yml
+* **Name:** Run Tests and Deploy
+* **Configuration file:** `test-and-deploy.yaml`
+* **Triggered by:** Push requests to
+  - branches
+    - `master`
+    - `next-version`
+  - version tags, ie. tags that begin with `version-`
 
-Upon a push request to `master`, builds a Docker image and update the `master` tag image at Docker Hub with it.
-1. Checkout the source to a temporary work folder for GitHub workflows.
-2. Run all tests.
-3. Build a Docker image.
-4. Push the image to Docker Hub using the `master` tag.
+<img width="727" alt="Workflow: Run tests, deploy and push Docker image" src="https://github.com/cc-wong/python-webservice-demo/assets/52849782/75881ee6-e60f-4d19-a5aa-a8851fa4f399">
 
-# Docker Hub webhook
-**Name:** python-webservice-demo: deploy master image
+For `master`:
+1. Run all test cases.
+2. If all tests pass: (the following are executed in parallel)
+   - Trigger Render's deploy hook to deploy the webservice.
+   - Build a Docker image with tag name `latest`, and push it to Docker Hub.
 
-When an image is pushed to Docker Hub with the `master` tag, a deployment to Render is triggered using the web service's Deploy Hook.\
-Therefore, this webhook is triggered as a result of the aforementioned GitHub workflow.
+For `next-version`:
+1. Run all test cases.
+
+For `version-*` tags:
+1. Run all test cases.
+2. If all tests pass, build a Docker image with tag name the same as the Git tag, and push it to Docker Hub.
