@@ -4,7 +4,7 @@
 > thus triggering unwanted deployments even when no changes are made to the `master` branch.
 
 # GitHub workflow
-* **Name:** Run Tests and Deploy
+* **Name:** Run Tests and Deploy [![Run Tests and Deploy](https://github.com/cc-wong/python-webservice-demo/actions/workflows/test-and-deploy.yaml/badge.svg)](https://github.com/cc-wong/python-webservice-demo/actions/workflows/test-and-deploy.yaml)
 * **Configuration file:** `test-and-deploy.yaml`
 * **Triggered by:** Push requests to
   - branches
